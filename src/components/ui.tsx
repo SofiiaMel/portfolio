@@ -1,6 +1,6 @@
 import { useRef, type AnchorHTMLAttributes, type CSSProperties, type ReactNode } from 'react';
 import { useApp } from '../lib/context';
-import { delay, type Route } from '../lib/site';
+import { CV_FILE, delay, type Route } from '../lib/site';
 
 /* ---------- ikona strzałki ---------- */
 const ARROWS = {
@@ -79,19 +79,19 @@ export const ButtonSoon = ({ children, variant, small }: ButtonStyle & { childre
   </span>
 );
 
-/** Pobranie CV. Gdy PDF będzie w public/, wystarczy zmienić ten jeden komponent. */
+/** Pobranie CV. Aby podmienić plik, zastąp PDF w public/ (nazwa: CV_FILE w lib/site.ts). */
 export function CvButton({
   children,
   className,
   ...style
 }: ButtonStyle & { children?: ReactNode; className?: string }) {
-  const { T, toast } = useApp();
+  const { T } = useApp();
   return (
-    <button
-      type="button"
+    <a
+      href={CV_FILE}
+      download
       className={className ?? btn({ variant: 'secondary', ...style })}
       {...mag(style.magnetic)}
-      onClick={() => toast(T('CV w PDF pojawi się tu wkrótce', 'The PDF CV will be available here soon'))}
     >
       {children ?? (
         <>
@@ -99,7 +99,7 @@ export function CvButton({
           <Arrow to="d" />
         </>
       )}
-    </button>
+    </a>
   );
 }
 
