@@ -1,0 +1,70 @@
+/* Tokeny projektu. Jedyne miejsce, w którym wpisujemy kolory, promienie i odstępy.
+   Nazwy odpowiadają zmiennym w Figmie: color/text/primary -> --color-text-primary */
+:root {
+  color-scheme: light;
+
+  /* Tła i tekst */
+  --color-background-default: #fff;
+  --color-background-alt: #f6f4fd;
+  --color-background-dark: #1f1c24;
+  --color-background-deep: #0e0e0e;
+  --color-text-primary: #1f1c24;
+  --color-text-secondary: #696472;
+  --color-text-on-dark: #fff;
+  --color-text-on-dark-muted: #b2adb9;
+  --color-border-default: #ece8f4;
+  --color-border-dark: #3a3541;
+
+  /* Akcenty */
+  --color-accent-violet: #6a55d6;
+  --color-accent-yellow: #f7c948;
+  --color-accent-coral: #f08a6c;
+  --color-accent-lavender: #d6cef2;
+  --color-status-success: #22c55e;
+
+  /* Pastele (tła kart) */
+  --color-card-lilac: #ece7fb;
+  --color-card-peach: #fde5da;
+  --color-card-sage: #e2f0e1;
+  --color-card-sky: #e0edf9;
+  --color-card-butter: #fbf1cc;
+  --color-card-pink: #f8e3ef;
+
+  /* Case study BalanSe */
+  --color-project-balanse-food: #27a236;
+  --color-project-balanse-food-light: #e3f4e5;
+  --color-project-balanse-training: #ff9437;
+  --color-project-balanse-training-light: #ffebdb;
+  --color-project-balanse-meditation: #8b33aa;
+  --color-project-balanse-meditation-light: #f3e6f8;
+  --color-project-balanse-sleep: #1c51cf;
+  --color-project-balanse-sleep-light: #e3ebfb;
+  --color-project-balanse-account: #05b3b3;
+  --color-project-balanse-account-light: #ddf5f5;
+
+  /* Typografia */
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-accent: 'Instrument Serif', serif;
+
+  /* Odstępy */
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+  --layout-section-y: 64px;
+
+  /* Zaokrąglenia */
+  --radius-tile: 16px; /* w Figmie wpisane ręcznie, bez zmiennej */
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 28px;
+  --radius-2xl: 32px;
+  --radius-pill: 999px;
+
+  /* Układ i ruch */
+  --layout-content-width: 1128px;
+  --view-height: calc(100vh - 96px);
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}

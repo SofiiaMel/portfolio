@@ -1,0 +1,65 @@
+.sg h3 {
+  font-size: 18px;
+  margin: var(--space-xl) 0 var(--space-md);
+}
+.sgh {
+  margin: var(--layout-section-y) 0 var(--space-lg);
+}
+.sgc {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--space-md);
+}
+.sgs i {
+  display: block;
+  height: 88px;
+  border-radius: var(--radius-tile);
+  border: 1px solid var(--color-border-default);
+  margin-bottom: var(--space-xs);
+}
+.sgs b,
+.sgs code {
+  display: block;
+  font-size: 14px;
+}
+.sg code,
+.sg small {
+  color: var(--color-text-secondary);
+  font-size: 13px;
+}
+.sgt {
+  display: grid;
+  gap: var(--space-sm);
+}
+.sgt small {
+  margin-top: var(--space-md);
+}
+.sgp {
+  display: grid;
+  grid-template-columns: 100px 60px 1fr;
+  align-items: center;
+  gap: var(--space-md);
+  padding: 6px 0;
+  font-size: 14px;
+}
+.sgp i {
+  height: 16px;
+  background: var(--color-accent-violet);
+  border-radius: 4px;
+}
+.sgr {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: var(--space-md);
+  align-items: center;
+  padding: var(--space-sm) 0;
+}
+.sgr .tags {
+  align-items: center;
+  gap: var(--space-sm);
+}
+@media (max-width: 600px) {
+  .sgr {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
