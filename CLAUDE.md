@@ -27,7 +27,6 @@ Portfolio UX/UI Sofii Melnychuk. React + TypeScript + Vite.
 - `public/img/` obrazy
 
 ## Jeszcze do zrobienia (celowe zaślepki, nie wymyślaj treści)
-- plik PDF z CV: komponent `CvButton` w `src/components/ui.tsx`
 - linki „Zobacz na żywo” i „Prototyp w Figmie”: `ButtonSoon`
 - numer telefonu: `PHONE` w `src/lib/site.ts`
 - case study poza BalanSe
