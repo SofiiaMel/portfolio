@@ -13,10 +13,6 @@ npm run dev
 
 Strona otworzy się tylko na tym komputerze, pod adresem http://localhost:5173, a styleguide pod http://localhost:5173/#styleguide
 
-## Wersja na serwer
+## Publikacja
 
-```
-npm run build
-```
-
-Gotowe pliki pojawią się w folderze `dist`. Na serwer trafia tylko jego zawartość.
+Strona publikuje się automatycznie po każdej zmianie w gałęzi `main`.
